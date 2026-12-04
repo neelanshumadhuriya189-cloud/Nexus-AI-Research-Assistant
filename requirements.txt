@@ -17,3 +17,4 @@ matplotlib
 langchain-community
 langchain-huggingface
 sentence-transformers
+pydantic-settings
