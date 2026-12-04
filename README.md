@@ -1,6 +1,6 @@
 # Nexus – AI Research & Document Intelligence Assistant
 
-Nexus is an AI-powered assistant that performs web research, analyzes PDF documents, and answers questions using RAG and conversational memory.
+Nexus is an AI-powered assistant for web research, PDF analysis, and question answering using RAG and conversational memory.
 
 ## Features
 - Autonomous AI research
@@ -40,7 +40,7 @@ TAVILY_API_KEY=your_api_key
 streamlit run app/ui/streamlit_app.py
 ```
 
-**Note:** Each user must install Ollama and download the model to run Nexus locally.
+**Note:** Users must install Ollama and download the model to run Nexus locally.
 
 ## Author
 Neelanshu Madhuriya
